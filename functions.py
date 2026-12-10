@@ -51,14 +51,13 @@ calculate(5,6)'''
 cal()'''
     
 
-#using while loop->it will iteratate the loop untile condition false
+#using while loop->it will iteratate the loop until condition false
 '''while True:
     def cal():
         a=int(input("Enter a:"))
         b=int(input("Enter b:"))
         print(a+b)
     cal()'''
-
 
 #using recursion-->A function which is call by itself
 
@@ -68,7 +67,6 @@ cal()'''
     print(a+b)
     cal()  #calling function by itself
 cal()'''
-
 
 '''def fullname():
     fname=input("First name:")
@@ -89,7 +87,6 @@ print(mul(2,3))'''   #by using only return it will not print the result
 
 
 #Print v/s Return
-
 '''def program(a,b):
     c=a+b
     d=a-b
@@ -98,7 +95,6 @@ print(mul(2,3))'''   #by using only return it will not print the result
     print(d)
     print(e)
 program(6,5)'''
-
 
 '''def program(a,b):
     c=a+b
@@ -369,22 +365,3 @@ print(b)
 print(*c)'''
 
 #---------------------------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
