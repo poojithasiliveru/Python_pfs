@@ -134,20 +134,3 @@ elif pizza=="corn_pizza":
     print("200")
 elif pizza=="french_fries&coke":
     print("150")'''
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
