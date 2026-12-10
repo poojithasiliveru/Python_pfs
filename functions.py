@@ -1,4 +1,4 @@
-d#FUNCTIONS
+#FUNCTIONS
 
 #without using functions
 
