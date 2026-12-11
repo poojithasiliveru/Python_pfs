@@ -42,14 +42,3 @@ while True:
     gender=input("choose the gender:")  
     age=int(input("Enter age:"))
     Ticket()
-
-
-
-
-
-
-
-
-
-
-
