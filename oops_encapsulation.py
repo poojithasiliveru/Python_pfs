@@ -50,11 +50,3 @@ obj.method1() #calling with the method_name
 obj.method2()
 print(obj._parent__privatedata)   #calling with the variable_name
 '''
-
-
-
-
-
-
-
-
