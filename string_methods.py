@@ -100,14 +100,14 @@ b.lower()
 c="hello"
 c.lower()
 'hello'
-#CAPITALIZE-->FIRST LETTER OF THE WORD WILL BE CATALIZED
+#CAPITALIZE-->FIRST LETTER OF THE WORD WILL BE CAPITALIZED
 a="codegnan"
 a.capitalize()
 'Codegnan'
 b="data"
 b.capitalize()
 'Data'
-#TITLE-->EVERY WORD FIRST LETTER WILL BE CAPITAL
+#TITLE-->EVERY WORD FIRST LETTER WILL BE CAPITALIZED
 a="python course"
 a.title()
 'Python Course'
