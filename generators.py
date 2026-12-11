@@ -76,28 +76,3 @@ d=mygen()
 print(next(d)) #prints "python"
 print(next(d)) #prints "java"
 print(next(d)) #prints "DSA"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
