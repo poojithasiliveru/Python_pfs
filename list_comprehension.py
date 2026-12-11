@@ -97,13 +97,3 @@ c=[a[i]+b[i] for i in range(5)]   #method2
 print(c)
 '''
 
-
-
-
-
-
-
-
-
-
-
