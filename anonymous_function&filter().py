@@ -251,21 +251,3 @@ print("Highest Marks:",max(a))
 print("Lowest Marks:",min(a))
 print("Total Marks:",sum(a))
 print("Average Marks:",sum(a)/n)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
