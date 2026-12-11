@@ -3,7 +3,7 @@
 #try->Instructions from which we are expecting the exceptions(it handle all the errors if the all the instrictios that are raised errors)
 #except->exceptions are raised in try block, it will be handle by this block.
 #else->optional(no exceptions) it will execute only if 'try' block is executed
-#finany->always it will display
+#finally->it is always executed
 
 '''
 while True:
@@ -116,30 +116,6 @@ print(b)
 
 b=re.findall(r"\bdo\w*",a)  #(we can use * also)\b set the boundary to find particular pattern words
 print(b)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
