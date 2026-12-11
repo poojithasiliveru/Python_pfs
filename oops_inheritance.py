@@ -181,17 +181,3 @@ print(dir(a))
 print(a.name)
 print(a.age)
 '''
-
-
-
-
-
-
-
-
-
-
-
-
-
-
